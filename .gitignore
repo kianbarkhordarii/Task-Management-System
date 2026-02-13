@@ -1,0 +1,15 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Database / Private Files
+data.xlsx
+*.log
+
+# Environments
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
